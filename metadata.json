@@ -1,0 +1,5 @@
+{
+  "name": "AVG Privacy Statement Generator",
+  "description": "Een interactieve tool voor ondernemers om een AVG-proof privacyverklaring te genereren op basis van een vragenlijst.",
+  "requestFramePermissions": []
+}
